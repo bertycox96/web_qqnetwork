@@ -1,0 +1,39 @@
+GET http://localhost:8080/user/2
+
+###
+
+GET http://localhost:8080/user/2/subscriptions
+
+###
+
+GET http://localhost:8080/user/2/subscribers
+
+###
+
+GET http://localhost:8080/user?searchText=arley
+
+###
+
+GET http://localhost:8080/user/current
+
+###
+
+POST http://localhost:8080/user
+Content-Type:application/json; charset=UTF-8
+
+{
+  "username": "user01k1",
+  "name": "John",
+  "surname": "Doe",
+  "email": "john21@gmail.com",
+  "password": "secret"
+}
+
+###
+
+PATCH http://localhost:8080/user
+Content-Type:application/json; charset=UTF-8
+
+{
+  "name": "updated_name"
+}
